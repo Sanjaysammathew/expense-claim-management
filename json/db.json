@@ -123,12 +123,12 @@
       "description": "Went to Annapoorna ate meals",
       "priority": "Medium",
       "status": "Pending",
-      "isDeleted": false,
+      "isDeleted": true,
       "remark": "",
       "approvedBy": "",
       "decisionDate": "",
       "createdAt": "2026-06-16T10:40:33.984Z",
-      "updatedAt": "2026-06-18T12:56:07.650Z",
+      "updatedAt": "2026-06-18T15:14:16.645Z",
       "id": "VAgC7Mcrdq4"
     },
     {
@@ -194,7 +194,7 @@
       "category": "Travel",
       "amount": "3000",
       "expenseDate": "2026-06-17",
-      "description": "",
+      "description": "Went to hotel for meeting",
       "status": "Completed",
       "isDeleted": false,
       "remark": "it is approved",
@@ -291,7 +291,7 @@
       "approvedBy": "",
       "decisionDate": "",
       "createdAt": "2026-06-18T10:48:54.051Z",
-      "updatedAt": "2026-06-18T13:02:01.897Z",
+      "updatedAt": "2026-06-18T15:12:25.533Z",
       "id": "5AcQbUfGtp0"
     },
     {
@@ -329,6 +329,24 @@
       "createdAt": "2026-06-18T12:08:16.535Z",
       "updatedAt": "2026-06-18T12:08:16.535Z",
       "id": "MxRYOcKARso"
+    },
+    {
+      "employeeId": "101",
+      "employeeName": "Sanjay Sam Mathew",
+      "department": "HR",
+      "title": "Accomodations",
+      "category": "Equipment",
+      "amount": "2000",
+      "expenseDate": "2026-06-17",
+      "description": "bought equipment for servers",
+      "status": "Pending",
+      "isDeleted": false,
+      "remark": "",
+      "approvedBy": "",
+      "decisionDate": "",
+      "createdAt": "2026-06-18T15:13:25.637Z",
+      "updatedAt": "2026-06-18T15:13:25.637Z",
+      "id": "Vi6CvnJ-wYA"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

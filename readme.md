@@ -161,13 +161,13 @@ Claimly/
 ## 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/Sanjaysammathew/Expense-Management.git
+git clone https://github.com/Sanjaysammathew/expense-claim-management.git
 ```
 
 ## 2️⃣ Navigate to Project
 
 ```bash
-cd expense-management
+cd expense-claim-management
 ```
 
 ## 3️⃣ Install JSON Server
